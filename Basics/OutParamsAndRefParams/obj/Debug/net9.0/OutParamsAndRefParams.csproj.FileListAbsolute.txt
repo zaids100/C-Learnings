@@ -1,0 +1,14 @@
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.AssemblyInfoInputs.cache
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.AssemblyInfo.cs
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.csproj.CoreCompileInputs.cache
+D:\C#\Basics\OutParamsAndRefParams\bin\Debug\net9.0\OutParamsAndRefParams.exe
+D:\C#\Basics\OutParamsAndRefParams\bin\Debug\net9.0\OutParamsAndRefParams.deps.json
+D:\C#\Basics\OutParamsAndRefParams\bin\Debug\net9.0\OutParamsAndRefParams.runtimeconfig.json
+D:\C#\Basics\OutParamsAndRefParams\bin\Debug\net9.0\OutParamsAndRefParams.dll
+D:\C#\Basics\OutParamsAndRefParams\bin\Debug\net9.0\OutParamsAndRefParams.pdb
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.dll
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\refint\OutParamsAndRefParams.dll
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.pdb
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\OutParamsAndRefParams.genruntimeconfig.cache
+D:\C#\Basics\OutParamsAndRefParams\obj\Debug\net9.0\ref\OutParamsAndRefParams.dll

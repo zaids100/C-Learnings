@@ -1,0 +1,14 @@
+D:\C#\LambdaExpression\bin\Debug\net9.0\LambdaExpression.exe
+D:\C#\LambdaExpression\bin\Debug\net9.0\LambdaExpression.deps.json
+D:\C#\LambdaExpression\bin\Debug\net9.0\LambdaExpression.runtimeconfig.json
+D:\C#\LambdaExpression\bin\Debug\net9.0\LambdaExpression.dll
+D:\C#\LambdaExpression\bin\Debug\net9.0\LambdaExpression.pdb
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.AssemblyInfoInputs.cache
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.AssemblyInfo.cs
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.csproj.CoreCompileInputs.cache
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.dll
+D:\C#\LambdaExpression\obj\Debug\net9.0\refint\LambdaExpression.dll
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.pdb
+D:\C#\LambdaExpression\obj\Debug\net9.0\LambdaExpression.genruntimeconfig.cache
+D:\C#\LambdaExpression\obj\Debug\net9.0\ref\LambdaExpression.dll

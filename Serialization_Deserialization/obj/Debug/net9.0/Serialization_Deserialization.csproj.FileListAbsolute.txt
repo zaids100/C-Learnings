@@ -1,0 +1,14 @@
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.AssemblyInfoInputs.cache
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.AssemblyInfo.cs
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.csproj.CoreCompileInputs.cache
+D:\C#\Serialization_Deserialization\bin\Debug\net9.0\Serialization_Deserialization.exe
+D:\C#\Serialization_Deserialization\bin\Debug\net9.0\Serialization_Deserialization.deps.json
+D:\C#\Serialization_Deserialization\bin\Debug\net9.0\Serialization_Deserialization.runtimeconfig.json
+D:\C#\Serialization_Deserialization\bin\Debug\net9.0\Serialization_Deserialization.dll
+D:\C#\Serialization_Deserialization\bin\Debug\net9.0\Serialization_Deserialization.pdb
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.dll
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\refint\Serialization_Deserialization.dll
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.pdb
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\Serialization_Deserialization.genruntimeconfig.cache
+D:\C#\Serialization_Deserialization\obj\Debug\net9.0\ref\Serialization_Deserialization.dll

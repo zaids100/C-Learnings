@@ -1,0 +1,14 @@
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.AssemblyInfoInputs.cache
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.AssemblyInfo.cs
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.csproj.CoreCompileInputs.cache
+D:\C#\UserRegistrationSystem\bin\Debug\net9.0\UserRegistrationSystem.exe
+D:\C#\UserRegistrationSystem\bin\Debug\net9.0\UserRegistrationSystem.deps.json
+D:\C#\UserRegistrationSystem\bin\Debug\net9.0\UserRegistrationSystem.runtimeconfig.json
+D:\C#\UserRegistrationSystem\bin\Debug\net9.0\UserRegistrationSystem.dll
+D:\C#\UserRegistrationSystem\bin\Debug\net9.0\UserRegistrationSystem.pdb
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.dll
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\refint\UserRegistrationSystem.dll
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.pdb
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\UserRegistrationSystem.genruntimeconfig.cache
+D:\C#\UserRegistrationSystem\obj\Debug\net9.0\ref\UserRegistrationSystem.dll

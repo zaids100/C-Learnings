@@ -1,0 +1,14 @@
+D:\C#\Assignments\assignment_4\bin\Debug\net9.0\assignment_4.exe
+D:\C#\Assignments\assignment_4\bin\Debug\net9.0\assignment_4.deps.json
+D:\C#\Assignments\assignment_4\bin\Debug\net9.0\assignment_4.runtimeconfig.json
+D:\C#\Assignments\assignment_4\bin\Debug\net9.0\assignment_4.dll
+D:\C#\Assignments\assignment_4\bin\Debug\net9.0\assignment_4.pdb
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.AssemblyInfoInputs.cache
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.AssemblyInfo.cs
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.csproj.CoreCompileInputs.cache
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.dll
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\refint\assignment_4.dll
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.pdb
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\assignment_4.genruntimeconfig.cache
+D:\C#\Assignments\assignment_4\obj\Debug\net9.0\ref\assignment_4.dll

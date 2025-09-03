@@ -1,0 +1,23 @@
+﻿@page "{id}"
+@model MovieTicketBooking.Pages.DeleteMovieModel
+@{
+    ViewData["Title"] = "Delete Movie";
+}
+
+<div class="container mt-4">
+    <h2>Delete Movie</h2>
+
+    <div class="alert alert-warning">
+        <p>Are you sure you want to delete this movie?</p>
+        <ul>
+            <li><b>ID:</b> @Model.Movie.MovieId</li>
+            <li><b>Title:</b> @Model.Movie.Title</li>
+            <li><b>Genre:</b> @Model.Movie.Genre</li>
+        </ul>
+    </div>
+
+    <form method="post">
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-page="/Movie" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

@@ -1,0 +1,14 @@
+D:\C#\Assignments\Handson_20_08_25\bin\Debug\net9.0\Handson_20_08_25.exe
+D:\C#\Assignments\Handson_20_08_25\bin\Debug\net9.0\Handson_20_08_25.deps.json
+D:\C#\Assignments\Handson_20_08_25\bin\Debug\net9.0\Handson_20_08_25.runtimeconfig.json
+D:\C#\Assignments\Handson_20_08_25\bin\Debug\net9.0\Handson_20_08_25.dll
+D:\C#\Assignments\Handson_20_08_25\bin\Debug\net9.0\Handson_20_08_25.pdb
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.AssemblyInfoInputs.cache
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.AssemblyInfo.cs
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.csproj.CoreCompileInputs.cache
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.dll
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\refint\Handson_20_08_25.dll
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.pdb
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\Handson_20_08_25.genruntimeconfig.cache
+D:\C#\Assignments\Handson_20_08_25\obj\Debug\net9.0\ref\Handson_20_08_25.dll

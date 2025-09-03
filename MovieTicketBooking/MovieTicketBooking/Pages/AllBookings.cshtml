@@ -1,0 +1,41 @@
+﻿@page
+@model MovieTicketBooking.Pages.AllBookingsModel
+@{
+}
+<h2>All Bookings (Admin View)</h2>
+
+@if (Model.Bookings.Count == 0)
+{
+    <p>No bookings found.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Booking ID</th>
+                <th>User ID</th>
+                <th>Movie ID</th>
+                <th>Booking Time</th>
+                <th>Show Time</th>
+                <th>Price</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var b in Model.Bookings)
+            {
+                <tr>
+                    <td>@b.BookingId</td>
+                    <td>@b.UserId</td>
+                    <td>@b.MovieId</td>
+                    <td>@b.BookingTime.ToString("g")</td>
+                    <td>@b.ShowTime.ToString("g")</td>
+                    <td>@b.Price.ToString("C")</td>
+                    <td>@b.Status</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <a asp-page="/UpdateBookingStatus" class="btn btn-success mb-3"> Update Booking Status</a>
+}

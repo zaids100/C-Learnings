@@ -1,0 +1,57 @@
+﻿@page
+@model MovieTicketBooking.Pages.MoviesModel
+@{
+    ViewData["Title"] = "Movies Dashboard";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-4 text-center fw-bold">🎬 Movie Management Dashboard</h2>
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <form method="get" class="d-flex" style="width: 300px;">
+            <input type="text" name="search" class="form-control" placeholder="🔍 Search by title..."
+                   value="@Request.Query["search"]" />
+            <button type="submit" class="btn btn-primary ms-2">Search</button>
+        </form>
+
+        <div>
+            <a asp-page="/AddMovie" class="btn btn-success me-2">➕ Add Movie</a>
+            <a asp-page="/CreateBooking" class="btn btn-outline-primary me-2">🎟️ Add Booking</a>
+            <a asp-page="/AllBookings" class="btn btn-outline-info me-2">📋 Show Bookings</a>
+            <a asp-page="/Revenue" class="btn btn-outline-warning">💰 Show Revenue</a>
+        </div>
+    </div>
+
+   
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @foreach (var movie in Model.Movies)
+        {
+            <div class="col">
+                <div class="card shadow-sm border-0 h-100">
+                    @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                    {
+                        <img src="@movie.PosterUrl" class="card-img-top" alt="@movie.Title Poster"
+                             style="height: 300px; object-fit: cover;" />
+                    }
+                    else
+                    {
+                        <img src="/images/placeholder.jpg" class="card-img-top" alt="No Poster"
+                             style="height: 300px; object-fit: cover;" />
+                    }
+
+                    <div class="card-body">
+                        <h5 class="card-title text-primary fw-bold">@movie.Title</h5>
+                        <p class="card-text mb-1"><strong>Genre:</strong> @movie.Genre</p>
+                        <p class="card-text mb-1"><strong>Duration:</strong> @movie.Duration mins</p>
+                        <p class="card-text mb-1"><strong>Release:</strong> @movie.ReleaseDate.ToString("yyyy-MM-dd")</p>
+                        <p class="card-text"><strong>⭐ Rating:</strong> @movie.Ratings</p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 d-flex justify-content-between">
+                        <a asp-page="/EditMovie" asp-route-id="@movie.MovieId" class="btn btn-sm btn-warning">✏️ Edit</a>
+                        <a asp-page="/DeleteMovie" asp-route-id="@movie.MovieId" class="btn btn-sm btn-danger">🗑️ Delete</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,14 @@
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.AssemblyInfoInputs.cache
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.AssemblyInfo.cs
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.csproj.CoreCompileInputs.cache
+D:\C#\Basics\AbstractClasses\bin\Debug\net9.0\AbstractClasses.exe
+D:\C#\Basics\AbstractClasses\bin\Debug\net9.0\AbstractClasses.deps.json
+D:\C#\Basics\AbstractClasses\bin\Debug\net9.0\AbstractClasses.runtimeconfig.json
+D:\C#\Basics\AbstractClasses\bin\Debug\net9.0\AbstractClasses.dll
+D:\C#\Basics\AbstractClasses\bin\Debug\net9.0\AbstractClasses.pdb
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.dll
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\refint\AbstractClasses.dll
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.pdb
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\AbstractClasses.genruntimeconfig.cache
+D:\C#\Basics\AbstractClasses\obj\Debug\net9.0\ref\AbstractClasses.dll

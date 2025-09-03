@@ -1,0 +1,14 @@
+D:\C#\Basics\GetterSetter\bin\Debug\net9.0\GetterSetter.exe
+D:\C#\Basics\GetterSetter\bin\Debug\net9.0\GetterSetter.deps.json
+D:\C#\Basics\GetterSetter\bin\Debug\net9.0\GetterSetter.runtimeconfig.json
+D:\C#\Basics\GetterSetter\bin\Debug\net9.0\GetterSetter.dll
+D:\C#\Basics\GetterSetter\bin\Debug\net9.0\GetterSetter.pdb
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.AssemblyInfoInputs.cache
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.AssemblyInfo.cs
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.csproj.CoreCompileInputs.cache
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.dll
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\refint\GetterSetter.dll
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.pdb
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\GetterSetter.genruntimeconfig.cache
+D:\C#\Basics\GetterSetter\obj\Debug\net9.0\ref\GetterSetter.dll

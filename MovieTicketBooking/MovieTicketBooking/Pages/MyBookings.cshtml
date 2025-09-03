@@ -1,0 +1,35 @@
+﻿@page "{userId}"
+@model MovieTicketBooking.Pages.MyBookingsModel
+
+<h2>My Bookings</h2>
+
+@if (Model.Bookings.Count == 0)
+{
+    <p>No bookings found.</p>
+}
+else
+{
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <th>Booking ID</th>
+                <th>Movie ID</th>
+                <th>Show Time</th>
+                <th>Price</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var b in Model.Bookings)
+            {
+                <tr>
+                    <td>@b.BookingId</td>
+                    <td>@b.MovieId</td>
+                    <td>@b.ShowTime.ToString("g")</td>
+                    <td>@b.Price.ToString("C")</td>
+                    <td>@b.Status</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

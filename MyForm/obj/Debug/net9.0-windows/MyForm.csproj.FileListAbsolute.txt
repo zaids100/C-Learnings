@@ -1,0 +1,16 @@
+D:\C#\MyForm\bin\Debug\net9.0-windows\MyForm.exe
+D:\C#\MyForm\bin\Debug\net9.0-windows\MyForm.deps.json
+D:\C#\MyForm\bin\Debug\net9.0-windows\MyForm.runtimeconfig.json
+D:\C#\MyForm\bin\Debug\net9.0-windows\MyForm.dll
+D:\C#\MyForm\bin\Debug\net9.0-windows\MyForm.pdb
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.AssemblyInfoInputs.cache
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.AssemblyInfo.cs
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.csproj.CoreCompileInputs.cache
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.dll
+D:\C#\MyForm\obj\Debug\net9.0-windows\refint\MyForm.dll
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.pdb
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.genruntimeconfig.cache
+D:\C#\MyForm\obj\Debug\net9.0-windows\ref\MyForm.dll
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.Form1.resources
+D:\C#\MyForm\obj\Debug\net9.0-windows\MyForm.csproj.GenerateResource.cache

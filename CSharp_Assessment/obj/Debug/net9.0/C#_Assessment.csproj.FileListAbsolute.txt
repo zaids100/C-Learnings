@@ -1,0 +1,14 @@
+D:\C#\CSharp_Assessment\bin\Debug\net9.0\C#_Assessment.exe
+D:\C#\CSharp_Assessment\bin\Debug\net9.0\C#_Assessment.deps.json
+D:\C#\CSharp_Assessment\bin\Debug\net9.0\C#_Assessment.runtimeconfig.json
+D:\C#\CSharp_Assessment\bin\Debug\net9.0\C#_Assessment.dll
+D:\C#\CSharp_Assessment\bin\Debug\net9.0\C#_Assessment.pdb
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.AssemblyInfoInputs.cache
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.AssemblyInfo.cs
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.csproj.CoreCompileInputs.cache
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.dll
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\refint\C#_Assessment.dll
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.pdb
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\C#_Assessment.genruntimeconfig.cache
+D:\C#\CSharp_Assessment\obj\Debug\net9.0\ref\C#_Assessment.dll
